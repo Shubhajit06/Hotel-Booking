@@ -1,112 +1,114 @@
-Hotel Booking Data Analysis
-Project Overview
+# Hotel Booking Data Analysis
 
-This project performs Exploratory Data Analysis (EDA) on hotel booking demand data for City Hotel and Resort Hotel.
-The objective of this analysis is to understand customer booking behavior, cancellation trends, seasonal demand, and hotel performance using Python and visualization techniques.
+## Project Overview
+This project performs Exploratory Data Analysis (EDA) on hotel booking demand data for City Hotel and Resort Hotel. The objective of this analysis is to understand customer booking behavior, cancellation patterns, seasonal demand, and hotel performance using Python data analysis and visualization techniques.
 
-Dataset
+---
 
+## Dataset
 The dataset contains booking-level information such as:
 
-Hotel type (City Hotel / Resort Hotel)
-
-Booking cancellation status
-
-Lead time (days between booking and arrival)
-
-Arrival date (year, month, day)
-
-Number of adults, children, and babies
-
-Length of stay (weekdays and weekends)
-
-Meal preferences
-
-Market segment and booking channel
-
-Room type reserved and assigned
-
-Customer type and special requests
-
-Average Daily Rate (ADR)
-
-Reservation status and date
+- Hotel type (City Hotel / Resort Hotel)
+- Booking cancellation status
+- Lead time (days between booking and arrival)
+- Arrival date (year, month, day)
+- Number of adults, children, and babies
+- Length of stay (weekday and weekend nights)
+- Meal plan selected by customer
+- Market segment and distribution channel
+- Reserved and assigned room type
+- Customer type and special requests
+- Average Daily Rate (ADR)
+- Reservation status and reservation date
 
 File used: Hotel Bookings (4).csv
 
-Tools & Technologies
+---
 
-Python
+## Tools & Technologies
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+- VS Code
+- Git & GitHub
 
-Pandas
+---
 
-NumPy
+## Analysis Performed
 
-Matplotlib
+### Data Cleaning
+- Checked for missing values
+- Removed duplicate records
+- Filled missing values in children and country
+- Removed invalid bookings with zero guests
+- Created new features:
+  - Total Stay (week nights + weekend nights)
+  - Total People (adults + children + babies)
 
-Seaborn
+### Exploratory Data Analysis
+- City Hotel vs Resort Hotel booking comparison
+- Monthly and seasonal booking trends
+- Booking cancellation analysis
+- Meal preference analysis
+- Market segment and distribution channel analysis
+- Customer type distribution
 
-Jupyter Notebook / Google Colab
+### Customer Behavior
+- Lead time vs cancellation relationship
+- Repeated guest analysis
+- Special request analysis
 
-VS Code
+### Pricing Analysis
+- ADR (Average Daily Rate) distribution
+- Peak season demand analysis
+- Booking trends across months
 
-Analysis Performed
-Data Cleaning
+---
 
-Checked and handled missing values
+## Key Insights
+- City Hotels receive more bookings than Resort Hotels.
+- July and August are peak booking months.
+- Most customers prefer the Bed & Breakfast (BB) meal plan.
+- Higher lead time bookings show higher cancellation rates.
+- Majority of customers are transient (short-term travelers).
+- Very few customers are repeat guests.
 
-Removed duplicate records
+---
 
-Replaced null values in children and country columns
+## How to Run the Project
 
-Removed invalid bookings with zero guests
+1. Clone the repository
+git clone https://github.com/yourusername/Hotel-Booking.git
 
-Created new features:
+2. Open the project folder
 
-Total Stay (weekend nights + weekday nights)
+3. Open Jupyter Notebook / VS Code
 
-Total People (adults + children + babies)
+4. Run the notebook file:
+Hotel_Booking_Analysis.ipynb
 
-Exploratory Data Analysis
+---
 
-Hotel booking comparison (City vs Resort)
+## Project Structure
 
-Monthly and seasonal booking trends
+Hotel-Booking-Analysis/
+│
+├── Hotel_Booking_Analysis.ipynb
+├── Hotel Bookings (4).csv
+├── README.md
 
-Booking cancellation analysis
+---
 
-Meal preference analysis
+## Author
+Shubhajit Sarkar
 
-Market segment and distribution channel analysis
+---
 
-Customer type analysis
-
-Customer Behavior
-
-Lead time vs cancellation relationship
-
-Repeated guest analysis
-
-Special request patterns
-
-Pricing Analysis
-
-Average Daily Rate (ADR) distribution
-
-Demand during peak seasons
-
-Booking trends across months
-
-Key Insights
-
-City Hotels receive more bookings than Resort Hotels.
-
-July and August are peak booking months.
-
-Most customers prefer the Bed & Breakfast (BB) meal plan.
-
-High lead time bookings have higher cancellation rates.
-
-Majority of customers are transient (short-term travelers).
-
-Very few customers are repeated guests, indicating low customer loyalty.
+## Future Improvements
+- Build a machine learning model to predict booking cancellation
+- Create an interactive dashboard using Plotly or Power BI
+- Perform country-wise customer analysis
+- Implement hotel demand forecasting
